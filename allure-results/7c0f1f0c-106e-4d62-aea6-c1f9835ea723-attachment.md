@@ -1,0 +1,658 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - img "Black ribbon for mourning" [ref=e2]:
+    - img [ref=e3]
+  - generic [ref=e4]:
+    - link "Skip to content" [ref=e5] [cursor=pointer]:
+      - /url: "#content"
+    - generic [ref=e7]:
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - text: 
+          - link "044-513258" [ref=e10] [cursor=pointer]:
+            - /url: tel:044513258
+        - listitem [ref=e11]:
+          - text: 
+          - link "rmutiagritech@gmail.com" [ref=e12] [cursor=pointer]:
+            - /url: mailto:rmutiagritech@gmail.com
+        - listitem [ref=e13]:
+          - text: 
+          - link "หลักสูตรที่เปิดสอน" [ref=e14] [cursor=pointer]:
+            - /url: https://fat.surin.rmuti.ac.th/web/?page_id=7314
+      - generic [ref=e15]:
+        - generic [ref=e16]: " Notice:"
+        - link "สมัครเข้าศึกษาต่อ" [ref=e17] [cursor=pointer]:
+          - /url: https://www.surin.rmuti.ac.th/html/Quota/
+    - banner [ref=e18]:
+      - generic:
+        - generic [ref=e19]:
+          - paragraph [ref=e20]:
+            - link "คณะเกษตรศาสตร์และเทคโนโลยี มทร.อีสาน วข.สุรินทร์" [ref=e21] [cursor=pointer]:
+              - /url: https://fat.surin.rmuti.ac.th/web/
+          - paragraph [ref=e22]: "\"สร้างนักปฏิบัติ นวัตกร และผู้ประกอบการด้านการเกษตรและด้านเทคโนโลยี เป็นที่พึ่ง ทางวิชาการของสังคม\""
+        - search [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: "Search for:"
+            - searchbox "Search for:" [ref=e27]: หลักสูตรที่เปิดสอน
+          - button "Search" [ref=e28] [cursor=pointer]
+    - navigation [ref=e31]:
+      - text:  
+      - list [ref=e34]:
+        - listitem [ref=e35]:
+          - link " หน้าหลัก" [ref=e36] [cursor=pointer]:
+            - /url: /web
+        - listitem [ref=e37]:
+          - link " เกี่ยวกับ" [ref=e38] [cursor=pointer]:
+            - /url: "#"
+            - text:  เกี่ยวกับ
+            - generic [ref=e39]: 
+        - listitem [ref=e40]:
+          - link " หลักสูตรที่เปิดสอน" [ref=e41] [cursor=pointer]:
+            - /url: "#"
+            - text:  หลักสูตรที่เปิดสอน
+            - generic [ref=e42]: 
+        - listitem [ref=e43]:
+          - link " หน่วยงานภายใน" [ref=e44] [cursor=pointer]:
+            - /url: "#"
+            - text:  หน่วยงานภายใน
+            - generic [ref=e45]: 
+        - listitem [ref=e46]:
+          - link " บุคลากร" [ref=e47] [cursor=pointer]:
+            - /url: "#"
+            - text:  บุคลากร
+            - generic [ref=e48]: 
+        - listitem [ref=e49]:
+          - link " นักศึกษา" [ref=e50] [cursor=pointer]:
+            - /url: "#"
+            - text:  นักศึกษา
+            - generic [ref=e51]: 
+        - listitem [ref=e52]:
+          - link " นักวิจัย/บริการด้านIT" [ref=e53] [cursor=pointer]:
+            - /url: "#"
+            - text:  นักวิจัย/บริการด้านIT
+            - generic [ref=e54]: 
+        - listitem [ref=e55]:
+          - link "th Thai " [ref=e56] [cursor=pointer]:
+            - /url: "#"
+            - img "th" [ref=e57]
+            - text: Thai 
+          - list [ref=e58]:
+            - listitem [ref=e59]:
+              - link "en English" [ref=e60] [cursor=pointer]:
+                - /url: "#"
+                - img "en" [ref=e61]
+                - text: English
+            - listitem [ref=e62]:
+              - link "th Thai" [ref=e63] [cursor=pointer]:
+                - /url: "#"
+                - img "th" [ref=e64]
+                - text: Thai
+    - generic [ref=e65]:
+      - generic:
+        - generic:
+          - main [ref=e67]:
+            - 'heading "Search Results for: หลักสูตรที่เปิดสอน" [level=1] [ref=e69]'
+            - article [ref=e70]:
+              - heading "หลักสูตรที่เปิดสอน" [level=2] [ref=e72]:
+                - link "หลักสูตรที่เปิดสอน" [ref=e73] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?page_id=4655
+              - paragraph [ref=e75]:
+                - text: หลักสูตรที่เปิดสอน ระดับประกาศนียบัตรวิช
+                - link "อ่านต่อ …" [ref=e76] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?page_id=4655
+            - article [ref=e77]:
+              - generic [ref=e78]:
+                - heading "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568" [level=2] [ref=e79]:
+                  - link "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568" [ref=e80] [cursor=pointer]:
+                    - /url: https://fat.surin.rmuti.ac.th/web/?p=6374
+                - generic [ref=e81]:
+                  - generic [ref=e82]:
+                    - text: 
+                    - link "12 มีนาคม 2025" [ref=e83] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?p=6374
+                      - time [ref=e84]: 12 มีนาคม 2025
+                  - generic [ref=e85]:
+                    - text: 
+                    - link "Kulwadee Rueangkasem" [ref=e87] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?author=4
+              - paragraph [ref=e89]:
+                - text: "#เด็ก68 แนะแนวการศึกษาและประชาสัม"
+                - link "อ่านต่อ …" [ref=e90] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?p=6374
+              - generic [ref=e92]:
+                - text: 
+                - link "ข่าวกิจกรรม" [ref=e93] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?cat=7
+            - article [ref=e94]:
+              - generic [ref=e95]:
+                - heading "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568 “น้อง ๆ โรงเรียนพนาสนวิทยา”" [level=2] [ref=e96]:
+                  - link "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568 “น้อง ๆ โรงเรียนพนาสนวิทยา”" [ref=e97] [cursor=pointer]:
+                    - /url: https://fat.surin.rmuti.ac.th/web/?p=5966
+                - generic [ref=e98]:
+                  - generic [ref=e99]:
+                    - text: 
+                    - link "11 ธันวาคม 2024" [ref=e100] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?p=5966
+                      - time [ref=e101]: 11 ธันวาคม 2024
+                  - generic [ref=e102]:
+                    - text: 
+                    - link "Kulwadee Rueangkasem" [ref=e104] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?author=4
+              - paragraph [ref=e106]:
+                - text: 📣 แนะแนวการศึกษาและประชาสัมพันธ์ห
+                - link "อ่านต่อ …" [ref=e107] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?p=5966
+              - generic [ref=e109]:
+                - text: 
+                - link "ข่าวกิจกรรม" [ref=e110] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?cat=7
+            - article [ref=e111]:
+              - generic [ref=e112]:
+                - heading "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568 “น้อง ๆ โรงเรียนวีรวัฒน์โยธิน”" [level=2] [ref=e113]:
+                  - link "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568 “น้อง ๆ โรงเรียนวีรวัฒน์โยธิน”" [ref=e114] [cursor=pointer]:
+                    - /url: https://fat.surin.rmuti.ac.th/web/?p=5960
+                - generic [ref=e115]:
+                  - generic [ref=e116]:
+                    - text: 
+                    - link "9 ธันวาคม 2024" [ref=e117] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?p=5960
+                      - time [ref=e118]: 9 ธันวาคม 2024
+                  - generic [ref=e119]:
+                    - text: 
+                    - link "Kulwadee Rueangkasem" [ref=e121] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?author=4
+              - paragraph [ref=e123]:
+                - text: แนะแนวการศึกษาและประชาสัมพันธ์หลั
+                - link "อ่านต่อ …" [ref=e124] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?p=5960
+              - generic [ref=e126]:
+                - text: 
+                - link "ข่าวกิจกรรม" [ref=e127] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?cat=7
+            - article [ref=e128]:
+              - generic [ref=e129]:
+                - heading "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568 “น้อง ๆ โรงเรียนประสาทวิทยาคาร”" [level=2] [ref=e130]:
+                  - link "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568 “น้อง ๆ โรงเรียนประสาทวิทยาคาร”" [ref=e131] [cursor=pointer]:
+                    - /url: https://fat.surin.rmuti.ac.th/web/?p=5953
+                - generic [ref=e132]:
+                  - generic [ref=e133]:
+                    - text: 
+                    - link "9 ธันวาคม 2024" [ref=e134] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?p=5953
+                      - time [ref=e135]: 9 ธันวาคม 2024
+                  - generic [ref=e136]:
+                    - text: 
+                    - link "Kulwadee Rueangkasem" [ref=e138] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?author=4
+              - paragraph [ref=e140]:
+                - text: แนะแนวการศึกษาและประชาสัมพันธ์หลั
+                - link "อ่านต่อ …" [ref=e141] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?p=5953
+              - generic [ref=e143]:
+                - text: 
+                - link "ข่าวกิจกรรม" [ref=e144] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?cat=7
+            - article [ref=e145]:
+              - generic [ref=e146]:
+                - heading "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568 “น้อง ๆ โรงเรียนแกศึกษาพัฒนา”" [level=2] [ref=e147]:
+                  - link "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568 “น้อง ๆ โรงเรียนแกศึกษาพัฒนา”" [ref=e148] [cursor=pointer]:
+                    - /url: https://fat.surin.rmuti.ac.th/web/?p=5932
+                - generic [ref=e149]:
+                  - generic [ref=e150]:
+                    - text: 
+                    - link "3 ธันวาคม 2024" [ref=e151] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?p=5932
+                      - time [ref=e152]: 3 ธันวาคม 2024
+                  - generic [ref=e153]:
+                    - text: 
+                    - link "Kulwadee Rueangkasem" [ref=e155] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?author=4
+              - paragraph [ref=e157]:
+                - text: แนะแนวการศึกษาและประชาสัมพันธ์หลั
+                - link "อ่านต่อ …" [ref=e158] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?p=5932
+              - generic [ref=e160]:
+                - text: 
+                - link "ข่าวกิจกรรม" [ref=e161] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?cat=7
+            - article [ref=e162]:
+              - generic [ref=e163]:
+                - heading "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568 “น้อง ๆ โรงเรียนเมืองลีงวิทยา”" [level=2] [ref=e164]:
+                  - link "แนะแนวการศึกษาและประชาสัมพันธ์หลักสูตร ประจำปีการศึกษา 2568 “น้อง ๆ โรงเรียนเมืองลีงวิทยา”" [ref=e165] [cursor=pointer]:
+                    - /url: https://fat.surin.rmuti.ac.th/web/?p=5920
+                - generic [ref=e166]:
+                  - generic [ref=e167]:
+                    - text: 
+                    - link "29 พฤศจิกายน 2024" [ref=e168] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?p=5920
+                      - time [ref=e169]: 29 พฤศจิกายน 2024
+                  - generic [ref=e170]:
+                    - text: 
+                    - link "Kulwadee Rueangkasem" [ref=e172] [cursor=pointer]:
+                      - /url: https://fat.surin.rmuti.ac.th/web/?author=4
+              - paragraph [ref=e174]:
+                - text: แนะแนวการศึกษาและประชาสัมพันธ์หลั
+                - link "อ่านต่อ …" [ref=e175] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?p=5920
+              - generic [ref=e177]:
+                - text: 
+                - link "ข่าวกิจกรรม" [ref=e178] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/?cat=7
+          - complementary [ref=e179]:
+            - complementary [ref=e180]:
+              - paragraph [ref=e183]:
+                - link [ref=e184] [cursor=pointer]:
+                  - /url: https://voc.rmuti.ac.th/?org=2200
+                  - img [ref=e185]
+                - link [ref=e186] [cursor=pointer]:
+                  - /url: https://voc.rmuti.ac.th/?org=2200
+                  - img [ref=e187]
+                - link [ref=e188] [cursor=pointer]:
+                  - /url: https://li01.tci-thaijo.org/index.php/atj
+                  - img [ref=e189]
+                - link [ref=e190] [cursor=pointer]:
+                  - /url: https://drive.google.com/drive/folders/1ftnxSpzm56ltiE3sDmHm6pVSobiCY7js
+                  - img [ref=e191]
+                - link [ref=e192] [cursor=pointer]:
+                  - /url: https://af.surin.rmuti.ac.th/staff/
+                  - img [ref=e193]
+            - complementary [ref=e194]:
+              - paragraph [ref=e195]:
+                - strong [ref=e196]: บริการฐานข้อมูลออนไลน์
+            - complementary [ref=e197]:
+              - paragraph [ref=e198]:
+                - link [ref=e199] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/km/
+                  - img [ref=e200]
+            - complementary [ref=e201]:
+              - generic [ref=e205]:
+                - generic [ref=e207]:
+                  - link "บริการระบบออนไลน์" [ref=e208] [cursor=pointer]:
+                    - /url: "#"
+                    - generic [ref=e209]: บริการระบบออนไลน์
+                  - generic [ref=e212]: 
+                - generic [ref=e214]:
+                  - link "แบบประเมินระบบออนไลน์" [ref=e215] [cursor=pointer]:
+                    - /url: "#"
+                    - generic [ref=e216]: แบบประเมินระบบออนไลน์
+                  - generic [ref=e219]: 
+                - generic [ref=e221]:
+                  - link "Blog บุคลากร" [ref=e222] [cursor=pointer]:
+                    - /url: "#"
+                    - generic [ref=e223]: Blog บุคลากร
+                  - generic [ref=e226]: 
+            - complementary [ref=e227]:
+              - paragraph [ref=e228]:
+                - strong [ref=e229]: Hot link
+            - complementary [ref=e230]:
+              - paragraph [ref=e231]:
+                - link [ref=e232] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/wp-content/uploads/2022/03/JD-JS%20%e0%b8%95%e0%b9%89%e0%b8%99%e0%b8%89%e0%b8%9a%e0%b8%b1%e0%b8%9a%20%e0%b8%84%e0%b8%81%e0%b8%97.(2200).pdf
+                  - img [ref=e233]
+            - complementary [ref=e234]:
+              - paragraph [ref=e235]:
+                - iframe [ref=e236]:
+                  - generic [ref=f2e3]:
+                    - progressbar "Loading calendar" [ref=f2e5]
+                    - banner [ref=f2e7]:
+                      - generic [ref=f2e8]:
+                        - navigation "Date navigation" [ref=f2e10]:
+                          - generic [ref=f2e11]:
+                            - tooltip [ref=f2e12]: Monday, March 16
+                            - generic [ref=f2e13]:
+                              - button "Previous month" [ref=f2e14] [cursor=pointer]:
+                                - img [ref=f2e17]
+                              - tooltip [ref=f2e20]: Previous month
+                            - generic [ref=f2e21]:
+                              - button "Next month" [ref=f2e22] [cursor=pointer]:
+                                - img [ref=f2e25]
+                              - tooltip [ref=f2e28]: Next month
+                          - button "March 2026" [ref=f2e33]:
+                            - generic [ref=f2e34]:
+                              - generic [ref=f2e35]: March 2026
+                              - generic [ref=f2e36]:
+                                - generic [ref=f2e38]: Mar 2026
+                                - img [ref=f2e39]
+                        - generic [ref=f2e41]:
+                          - tooltip [ref=f2e42]: Send feedback to Google
+                          - generic [ref=f2e45]:
+                            - button "Select calendar" [ref=f2e46] [cursor=pointer]:
+                              - img [ref=f2e49]
+                            - tooltip [ref=f2e52]: Select calendar
+                          - tooltip [ref=f2e53]: Print my calendar (shows preview in new window)
+                          - navigation "View navigation" [ref=f2e54]:
+                            - button "Month" [ref=f2e57] [cursor=pointer]:
+                              - img [ref=f2e60]
+                    - main [ref=f2e63]:
+                      - generic "March 2026" [ref=f2e65]:
+                        - grid [ref=f2e66]:
+                          - row "Sunday Monday Tuesday Wednesday Thursday Friday Saturday" [ref=f2e67]:
+                            - columnheader "Sunday" [ref=f2e68]:
+                              - generic [ref=f2e69]: Sunday
+                              - generic [ref=f2e70]: Sun
+                            - columnheader "Monday" [ref=f2e71]:
+                              - generic [ref=f2e72]: Monday
+                              - generic [ref=f2e73]: Mon
+                            - columnheader "Tuesday" [ref=f2e74]:
+                              - generic [ref=f2e75]: Tuesday
+                              - generic [ref=f2e76]: Tue
+                            - columnheader "Wednesday" [ref=f2e77]:
+                              - generic [ref=f2e78]: Wednesday
+                              - generic [ref=f2e79]: Wed
+                            - columnheader "Thursday" [ref=f2e80]:
+                              - generic [ref=f2e81]: Thursday
+                              - generic [ref=f2e82]: Thu
+                            - columnheader "Friday" [ref=f2e83]:
+                              - generic [ref=f2e84]: Friday
+                              - generic [ref=f2e85]: Fri
+                            - columnheader "Saturday" [ref=f2e86]:
+                              - generic [ref=f2e87]: Saturday
+                              - generic [ref=f2e88]: Sat
+                          - row "No events, Sunday, March 1 No events, Monday, March 2 No events, Tuesday, March 3 No events, Wednesday, March 4 No events, Thursday, March 5 No events, Friday, March 6 No events, Saturday, March 7" [ref=f2e89]:
+                            - generic:
+                              - heading [level=2] [ref=f2e98]: Mar 1
+                              - heading [level=2] [ref=f2e99]: "2"
+                              - heading [level=2] [ref=f2e100]: "3"
+                              - heading [level=2] [ref=f2e101]: "4"
+                              - heading [level=2] [ref=f2e102]: "5"
+                              - heading [level=2] [ref=f2e103]: "6"
+                              - heading [level=2] [ref=f2e104]: "7"
+                            - generic [ref=f2e105]:
+                              - gridcell "No events, Sunday, March 1":
+                                - heading "No events, Sunday, March 1" [level=2] [ref=f2e106]
+                              - gridcell "No events, Monday, March 2":
+                                - heading "No events, Monday, March 2" [level=2] [ref=f2e107]
+                              - gridcell "No events, Tuesday, March 3":
+                                - heading "No events, Tuesday, March 3" [level=2] [ref=f2e108]
+                              - gridcell "No events, Wednesday, March 4":
+                                - heading "No events, Wednesday, March 4" [level=2] [ref=f2e109]
+                              - gridcell "No events, Thursday, March 5":
+                                - heading "No events, Thursday, March 5" [level=2] [ref=f2e110]
+                              - gridcell "No events, Friday, March 6":
+                                - heading "No events, Friday, March 6" [level=2] [ref=f2e111]
+                              - gridcell "No events, Saturday, March 7":
+                                - heading "No events, Saturday, March 7" [level=2] [ref=f2e112]
+                          - row "No events, Sunday, March 8 No events, Monday, March 9 No events, Tuesday, March 10 No events, Wednesday, March 11 No events, Thursday, March 12 No events, Friday, March 13 No events, Saturday, March 14" [ref=f2e113]:
+                            - generic:
+                              - heading [level=2] [ref=f2e122]: "8"
+                              - heading [level=2] [ref=f2e123]: "9"
+                              - heading [level=2] [ref=f2e124]: "10"
+                              - heading [level=2] [ref=f2e125]: "11"
+                              - heading [level=2] [ref=f2e126]: "12"
+                              - heading [level=2] [ref=f2e127]: "13"
+                              - heading [level=2] [ref=f2e128]: "14"
+                            - generic [ref=f2e129]:
+                              - gridcell "No events, Sunday, March 8":
+                                - heading "No events, Sunday, March 8" [level=2] [ref=f2e130]
+                              - gridcell "No events, Monday, March 9":
+                                - heading "No events, Monday, March 9" [level=2] [ref=f2e131]
+                              - gridcell "No events, Tuesday, March 10":
+                                - heading "No events, Tuesday, March 10" [level=2] [ref=f2e132]
+                              - gridcell "No events, Wednesday, March 11":
+                                - heading "No events, Wednesday, March 11" [level=2] [ref=f2e133]
+                              - gridcell "No events, Thursday, March 12":
+                                - heading "No events, Thursday, March 12" [level=2] [ref=f2e134]
+                              - gridcell "No events, Friday, March 13":
+                                - heading "No events, Friday, March 13" [level=2] [ref=f2e135]
+                              - gridcell "No events, Saturday, March 14":
+                                - heading "No events, Saturday, March 14" [level=2] [ref=f2e136]
+                          - row "No events, Sunday, March 15 No events, Monday, March 16, today No events, Tuesday, March 17 No events, Wednesday, March 18 No events, Thursday, March 19 No events, Friday, March 20 No events, Saturday, March 21" [ref=f2e137]:
+                            - generic:
+                              - heading [level=2] [ref=f2e146]: "15"
+                              - heading [level=2] [ref=f2e147]: "16"
+                              - heading [level=2] [ref=f2e148]: "17"
+                              - heading [level=2] [ref=f2e149]: "18"
+                              - heading [level=2] [ref=f2e150]: "19"
+                              - heading [level=2] [ref=f2e151]: "20"
+                              - heading [level=2] [ref=f2e152]: "21"
+                            - generic [ref=f2e153]:
+                              - gridcell "No events, Sunday, March 15":
+                                - heading "No events, Sunday, March 15" [level=2] [ref=f2e154]
+                              - gridcell "No events, Monday, March 16, today":
+                                - heading "No events, Monday, March 16, today" [level=2] [ref=f2e155]
+                              - gridcell "No events, Tuesday, March 17":
+                                - heading "No events, Tuesday, March 17" [level=2] [ref=f2e156]
+                              - gridcell "No events, Wednesday, March 18":
+                                - heading "No events, Wednesday, March 18" [level=2] [ref=f2e157]
+                              - gridcell "No events, Thursday, March 19":
+                                - heading "No events, Thursday, March 19" [level=2] [ref=f2e158]
+                              - gridcell "No events, Friday, March 20":
+                                - heading "No events, Friday, March 20" [level=2] [ref=f2e159]
+                              - gridcell "No events, Saturday, March 21":
+                                - heading "No events, Saturday, March 21" [level=2] [ref=f2e160]
+                          - row "No events, Sunday, March 22 No events, Monday, March 23 No events, Tuesday, March 24 No events, Wednesday, March 25 No events, Thursday, March 26 No events, Friday, March 27 No events, Saturday, March 28" [ref=f2e161]:
+                            - generic:
+                              - heading [level=2] [ref=f2e170]: "22"
+                              - heading [level=2] [ref=f2e171]: "23"
+                              - heading [level=2] [ref=f2e172]: "24"
+                              - heading [level=2] [ref=f2e173]: "25"
+                              - heading [level=2] [ref=f2e174]: "26"
+                              - heading [level=2] [ref=f2e175]: "27"
+                              - heading [level=2] [ref=f2e176]: "28"
+                            - generic [ref=f2e177]:
+                              - gridcell "No events, Sunday, March 22":
+                                - heading "No events, Sunday, March 22" [level=2] [ref=f2e178]
+                              - gridcell "No events, Monday, March 23":
+                                - heading "No events, Monday, March 23" [level=2] [ref=f2e179]
+                              - gridcell "No events, Tuesday, March 24":
+                                - heading "No events, Tuesday, March 24" [level=2] [ref=f2e180]
+                              - gridcell "No events, Wednesday, March 25":
+                                - heading "No events, Wednesday, March 25" [level=2] [ref=f2e181]
+                              - gridcell "No events, Thursday, March 26":
+                                - heading "No events, Thursday, March 26" [level=2] [ref=f2e182]
+                              - gridcell "No events, Friday, March 27":
+                                - heading "No events, Friday, March 27" [level=2] [ref=f2e183]
+                              - gridcell "No events, Saturday, March 28":
+                                - heading "No events, Saturday, March 28" [level=2] [ref=f2e184]
+                          - row "No events, Sunday, March 29 No events, Monday, March 30 No events, Tuesday, March 31 No events, Wednesday, April 1 No events, Thursday, April 2 No events, Friday, April 3 No events, Saturday, April 4" [ref=f2e185]:
+                            - generic:
+                              - heading [level=2] [ref=f2e194]: "29"
+                              - heading [level=2] [ref=f2e195]: "30"
+                              - heading [level=2] [ref=f2e196]: "31"
+                              - heading [level=2] [ref=f2e197]: Apr 1
+                              - heading [level=2] [ref=f2e198]: "2"
+                              - heading [level=2] [ref=f2e199]: "3"
+                              - heading [level=2] [ref=f2e200]: "4"
+                            - generic [ref=f2e201]:
+                              - gridcell "No events, Sunday, March 29":
+                                - heading "No events, Sunday, March 29" [level=2] [ref=f2e202]
+                              - gridcell "No events, Monday, March 30":
+                                - heading "No events, Monday, March 30" [level=2] [ref=f2e203]
+                              - gridcell "No events, Tuesday, March 31":
+                                - heading "No events, Tuesday, March 31" [level=2] [ref=f2e204]
+                              - gridcell "No events, Wednesday, April 1":
+                                - heading "No events, Wednesday, April 1" [level=2] [ref=f2e205]
+                              - gridcell "No events, Thursday, April 2":
+                                - heading "No events, Thursday, April 2" [level=2] [ref=f2e206]
+                              - gridcell "No events, Friday, April 3":
+                                - heading "No events, Friday, April 3" [level=2] [ref=f2e207]
+                              - gridcell "No events, Saturday, April 4":
+                                - heading "No events, Saturday, April 4" [level=2] [ref=f2e208]
+                    - contentinfo [ref=f2e209]:
+                      - generic [ref=f2e210]:
+                        - generic [ref=f2e211]: กิจกรรมภายในคณะฯ
+                        - generic [ref=f2e213]:
+                          - text: GMT+07
+                          - generic [ref=f2e214]: "Events shown in time zone: (GMT+07:00) Indochina Time - Bangkok"
+                        - generic [ref=f2e215]:
+                          - button "Add to Google Calendar (opens a new tab)" [ref=f2e216] [cursor=pointer]:
+                            - img [ref=f2e219]
+                          - tooltip [ref=f2e222]: Add to Google Calendar (opens a new tab)
+    - generic [ref=e237]:
+      - generic:
+        - generic:
+          - generic [ref=e238]:
+            - complementary [ref=e239]:
+              - paragraph [ref=e240]:
+                - strong [ref=e241]: ติดต่อเรา
+            - complementary [ref=e242]:
+              - paragraph [ref=e243]:
+                - text: คณะเกษตรศาสตร์และเทคโนโลยี
+                - text: 145 หมู่ 15 ตำบลนอกเมือง อำเภอเมืองสุรินทร์
+                - text: จังหวัดสุรินทร์ 32000
+                - text: โทร./แฟกซ์ 044-513258
+                - text: "Email: rmutiagritech@gmail.com"
+                - link "สำหรับผู้ดูแลระบบ" [ref=e244] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/web/wp-admin/
+            - complementary [ref=e245]:
+              - generic [ref=e246]:
+                - generic [ref=e247]:
+                  - img "2" [ref=e248]
+                  - img "3" [ref=e249]
+                  - img "7" [ref=e250]
+                  - img "5" [ref=e251]
+                  - img "1" [ref=e252]
+                  - img "2" [ref=e253]
+                - generic [ref=e254]:
+                  - generic [ref=e255]:
+                    - img [ref=e256]
+                    - text: "Views Today : 868"
+                  - generic [ref=e257]:
+                    - img [ref=e258]
+                    - text: "Total views : 1135951"
+          - generic [ref=e259]:
+            - complementary [ref=e260]:
+              - paragraph [ref=e261]:
+                - strong [ref=e262]: หน่วยงานภายใน
+            - complementary [ref=e263]:
+              - paragraph [ref=e264]:
+                - text: สาขา
+                - link "สาขาพืชศาสตร์ สิ่งทอและการออกแบบ" [ref=e265] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/plants/
+                - link "สาขาสัตวศาสตร์" [ref=e266] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/animal/
+                - link "สาขาประมง" [ref=e267] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/fisheries/
+                - link "สาขาเครื่องจักรกลเกษตร" [ref=e268] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/machinery/
+                - link "สาขาอุตสาหกรรมเกษตร" [ref=e269] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/agroin/
+                - link "สาขาวิศวกรรมเครื่องกล" [ref=e270] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/mech/
+                - link "สาขาเทคโนโลยีไฟฟ้า" [ref=e271] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/electric/
+                - link "สาขาเทคโนโลยีคอมพิวเตอร์" [ref=e272] [cursor=pointer]:
+                  - /url: https://computer.surin.rmuti.ac.th/computer/
+                - link "สาขาวิทยาศาสตร์และคณิตศาสตร์" [ref=e273] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/scimath/
+            - complementary [ref=e274]:
+              - paragraph [ref=e275]:
+                - strong [ref=e276]: ศูนย์
+            - complementary [ref=e277]:
+              - paragraph [ref=e278]:
+                - link "ศูนยทดสอบทางวิทยาศาสตร์" [ref=e279] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/alc/
+                - link "ศูนย์วิจัยและถ่ายทอดเทคโนโลยีเกษตรอินทรีย์" [ref=e280] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/agritechnology/
+                - link "ศูนย์วิจัยพลังงานและนวัตกรรม" [ref=e281] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/sub/energy/
+          - generic [ref=e282]:
+            - complementary [ref=e283]:
+              - paragraph [ref=e284]:
+                - strong [ref=e285]: หน่วยงานภายในวิทยาเขตสุรินทร์
+            - complementary [ref=e286]:
+              - paragraph [ref=e287]:
+                - text: ">>"
+                - link "สำนักงานวิทยาเขตสุรินทร์" [ref=e288] [cursor=pointer]:
+                  - /url: http://surin.rmuti.ac.th
+                - text: ">>"
+                - link "คณะเกษตรศาสตร์และเทคโนโลยี" [ref=e289] [cursor=pointer]:
+                  - /url: https://fat.surin.rmuti.ac.th/
+                - text: ">>"
+                - link "คณะเทคโนโลยีการจัดการ" [ref=e290] [cursor=pointer]:
+                  - /url: https://fmt.surin.rmuti.ac.th/
+            - complementary [ref=e291]:
+              - paragraph [ref=e292]: วิทยาเขต
+            - complementary [ref=e293]:
+              - paragraph [ref=e294]:
+                - text: ">>"
+                - link "ศูนย์กลางนครราชสีมา" [ref=e295] [cursor=pointer]:
+                  - /url: https://rmuti.ac.th/
+                - text: ">>"
+                - link "วิทยาเขตขอนแก่น" [ref=e296] [cursor=pointer]:
+                  - /url: https://www.kkc.rmuti.ac.th/
+                - text: ">>"
+                - link "วิทยาเขตสกลนคร" [ref=e297] [cursor=pointer]:
+                  - /url: https://www.skc.rmuti.ac.th/
+                - text: ">>"
+                - link "วิทยาเขตสุรินทร์" [ref=e298] [cursor=pointer]:
+                  - /url: https://surin.rmuti.ac.th/
+    - contentinfo [ref=e299]:
+      - generic [ref=e300]:
+        - generic [ref=e301]: Copyright. All rights reserved. | Faculty of Agriculture and Technology. Rajamangala University of Technology Isan Surin Campus.
+        - generic [ref=e302]:
+          - link "Proudly powered by WordPress" [ref=e303] [cursor=pointer]:
+            - /url: https://wordpress.org/
+          - text: "| Education Hub by"
+          - link "WEN Themes" [ref=e304] [cursor=pointer]:
+            - /url: https://wenthemes.com/
+  - text: 
+  - generic [ref=e306]:
+    - paragraph [ref=e308]:
+      - text: This website uses cookies to improve your experience. We'll assume you're ok with this, but you can opt-out if you wish.
+      - link "Read More" [ref=e309] [cursor=pointer]:
+        - /url: "#"
+    - generic [ref=e310]:
+      - link "Accept" [ref=e311] [cursor=pointer]:
+        - /url: "#"
+      - generic "Reject" [ref=e312] [cursor=pointer]: Decline
+      - link "Cookie Settings" [ref=e313] [cursor=pointer]:
+        - /url: "#"
+  - generic [ref=e314]: "{title}New"
+  - list [ref=e317]:
+    - listitem [ref=e318] [cursor=pointer]:
+      - generic [ref=e319]: →
+    - listitem [ref=e320] [cursor=pointer]:
+      - generic [ref=e321]:
+        - generic [ref=e322]: 
+        - text: Contact Us
+      - generic:
+        - generic:
+          - text: Contact Form
+          - generic:
+            - generic: 
+        - generic:
+          - generic:
+            - generic: คณะเกษตรศาสตร์และเทคโนโลยี
+            - textbox "คณะเกษตรศาสตร์และเทคโนโลยี"
+          - generic:
+            - generic: "044513258"
+            - generic:
+              - generic:
+                - combobox "Selected country":
+                  - generic:
+                    - generic:
+                      - generic: No country selected
+              - textbox "044513258*"
+          - generic:
+            - generic: Email
+            - textbox "Email":
+              - /placeholder: Email*
+          - generic:
+            - generic: Message
+            - textbox "Message":
+              - /placeholder: Message*
+          - button "Submit"
+    - listitem [ref=e323] [cursor=pointer]:
+      - link "" [ref=e325]:
+        - /url: https://www.facebook.com/agri.surin
+        - generic [ref=e326]: 
+      - generic:
+        - link "Facebook":
+          - /url: https://www.facebook.com/agri.surin
+    - listitem [ref=e327] [cursor=pointer]:
+      - link "" [ref=e329]:
+        - /url: https://www.youtube.com/@user-qv7wf9mr7i
+        - generic [ref=e330]: 
+      - generic:
+        - link "YouTube":
+          - /url: https://www.youtube.com/@user-qv7wf9mr7i
+  - generic [ref=e331]:
+    - generic "Open messengers list" [ref=e334] [cursor=pointer]:
+      - img [ref=e336]
+    - link "Go to GetButton.io website" [ref=e338] [cursor=pointer]:
+      - /url: https://getbutton.io/?utm_campaign=multy_widget&utm_medium=widget&utm_source=fat.surin.rmuti.ac.th
+      - img [ref=e340]
+```
